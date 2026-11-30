@@ -1,0 +1,4 @@
+#!/bin/sh
+# Runs the fast checks before a push leaves this machine (docs/pre-push-verify.md).
+# It never blocks a push because a tool is missing: only a failing check does.
+exec sh "$(git rev-parse --show-toplevel)/scripts/pre-push.sh" "$@"
