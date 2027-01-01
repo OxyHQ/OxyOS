@@ -15,11 +15,10 @@ import { desktopMenus } from "../../../apps/shell/src/app-menu";
 import astro from "../assets/apps/astro.png";
 import inbox from "../assets/apps/inbox.png";
 import mention from "../assets/apps/mention.png";
-import alia from "../assets/apps/alia.svg?raw";
 import allo from "../assets/apps/allo.png";
 import clarity from "../assets/apps/clarity.png";
 import noted from "../assets/apps/noted.png";
-import codea from "../assets/apps/codea.png";
+import gemies from "../assets/apps/gemies.png";
 import homiio from "../assets/apps/homiio.png";
 import moovo from "../assets/apps/moovo.png";
 import mercaria from "../assets/apps/mercaria.png";
@@ -33,7 +32,6 @@ import dropsea from "../assets/apps/dropsea.png";
 import astroThumbnail from "../assets/surfaces/astro.webp";
 import inboxThumbnail from "../assets/surfaces/inbox.png";
 import mentionThumbnail from "../assets/surfaces/mention.png";
-import aliaThumbnail from "../assets/surfaces/alia.png";
 import splitThumbnail from "../assets/surfaces/astro-split.webp";
 import workThumbnail from "../assets/surfaces/astro-work.webp";
 import wallpaper from "../../../config/includes.chroot_after_packages/usr/share/oxyos/wallpapers/solar-gradients/midday.jpg";
@@ -50,11 +48,10 @@ const applications: ShellApplication[] = [
   raster("astro", "Astro", astro, true),
   raster("inbox", "Inbox", inbox, true),
   raster("mention", "Mention", mention, true),
-  { id: "alia", name: "Alia", icon: { svg: alia }, pinned: true },
+  raster("gemies", "Gemies", gemies, true),
   raster("allo", "Allo", allo, true),
   raster("clarity", "Clarity", clarity, true),
   raster("noted", "Noted", noted, true),
-  raster("codea", "Codea", codea, true),
   raster("homiio", "Homiio", homiio),
   raster("moovo", "Moovo", moovo),
   raster("mercaria", "Mercaria", mercaria),
@@ -171,14 +168,6 @@ export function previewSnapshot(messages: ShellMessages): ShellSnapshot {
         workspaceId: "1",
         thumbnail: { uri: astroThumbnail },
         thumbnailSize: { width: 2880, height: 1800 },
-      },
-      {
-        id: "preview-alia",
-        appId: "alia",
-        title: "Alia",
-        workspaceId: "1",
-        thumbnail: { uri: aliaThumbnail },
-        thumbnailSize: { width: 2303, height: 1535 },
       },
       {
         id: "preview-mention",
@@ -321,7 +310,6 @@ function previewDocuments(now: number): SearchItem[] {
       modified: now - 20 * DAY,
     }),
     file("Pictures/Astro.webp", "image", { contentType: "image/webp", size: 361_442, icon: astroThumbnail, modified: now - 7 * DAY }),
-    file("Pictures/Alia.png", "image", { contentType: "image/png", size: 1_093_002, icon: aliaThumbnail, modified: now - 8 * DAY }),
     file("Movies/Demo OxyOS.mp4", "movie", { contentType: "video/mp4", size: 84_200_113, modified: now - 15 * DAY }),
     file("Music/Allo theme.mp3", "music", { contentType: "audio/mpeg", size: 5_402_884, modified: now - 50 * DAY }),
     file("Downloads/Backup.zip", "archive", { contentType: "application/zip", size: 230_118_222, modified: now - 60 * DAY }),

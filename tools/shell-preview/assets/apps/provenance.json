@@ -5,11 +5,9 @@
     "files": [
       "inbox.png",
       "mention.png",
-      "alia.svg",
       "allo.png",
       "clarity.png",
       "noted.png",
-      "codea.png",
       "homiio.png",
       "moovo.png",
       "mercaria.png",
@@ -18,10 +16,7 @@
       "goway.png",
       "commons-app.png",
       "accounts.png"
-    ],
-    "overrides": {
-      "alia.svg": "public/images/apps/alia-mark.svg"
-    }
+    ]
   },
   "astro": {
     "repository": "OxyHQ/Astro",
@@ -51,5 +46,10 @@
     "files": [
       "activity-monitor.png"
     ]
+  },
+  "gemies": {
+    "repository": "OxyHQ/website",
+    "path": "public/images/apps/gemies.png",
+    "revision": "87ffd9e9743b9b3c45fe744312c1ce74870056b4"
   }
 }
