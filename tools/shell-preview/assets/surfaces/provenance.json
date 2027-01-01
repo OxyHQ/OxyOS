@@ -14,12 +14,6 @@
       "source": "public/images/screenshots/mention-app.png"
     },
     {
-      "file": "alia.png",
-      "repository": "OxyHQ/website",
-      "revision": "f38826bf478a0d54f65cda117444c6c07a88a54e",
-      "source": "public/images/screenshots/alia-app.png"
-    },
-    {
       "file": "astro.webp",
       "repository": "OxyHQ/Astro",
       "revision": "5a6bf7d71c11b92b0e18ed8bee6a5211b2100a74",
